@@ -1,0 +1,13 @@
+# Shelf
+
+A fast, good-looking file explorer for Windows 11.
+
+**[Download Shelf](https://shelf-explorer.vercel.app)**
+
+- Search the way you'd ask: "videos over 1gb this week"
+- A live map of what fills your drives
+- ZIP, 7Z, RAR and TAR built in, with passwords and split parts, using every core
+- Its own Recycle Bin, tabs, date groups, Quick Look, light and dark
+- Can open every folder from any app, and hands it all back when you switch it off
+
+`latest.txt` tells installed copies which version is newest. `Shelf-Setup.exe` is the installer; its SHA-256 is in `latest.txt`.

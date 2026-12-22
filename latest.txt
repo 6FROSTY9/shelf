@@ -1,0 +1,4 @@
+version=1.1.0
+url=https://github.com/6FROSTY9/shelf/raw/main/Shelf-Setup.exe
+sha256=98d39ad4e3ff257c683e0716459394b330fbab40b7ee7eb583065b1d93d1d1be
+notes=Much faster archives, instant folder opening, your own Recycle Bin and Downloads by date.
