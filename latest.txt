@@ -1,4 +1,5 @@
-version=1.1.0
-url=https://github.com/6FROSTY9/shelf/raw/main/Shelf-Setup.exe
-sha256=98d39ad4e3ff257c683e0716459394b330fbab40b7ee7eb583065b1d93d1d1be
-notes=Much faster archives, instant folder opening, your own Recycle Bin and Downloads by date.
+version=1.2.0
+url=https://github.com/6FROSTY9/shelf/raw/5d6617b4f9fa57cd6c0b05f588b2043595a5b70b/Shelf-Setup.exe
+sha256=547d4020e3e97ddc67578cd2c5ec7d596dec38defe04f9f6e97ea3f984aed17b
+size=8007680
+notes=Extracting now stays in the folder you are in, with no extra Windows window.
