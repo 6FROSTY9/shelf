@@ -1,5 +1,5 @@
-version=1.5.2
-url=https://github.com/6FROSTY9/shelf/raw/784482d7ba98abe4bf0e9b7f802e748542467dce/Shelf-Setup.exe
-sha256=c2328da9c9ed80f35148549694366786571818d2970b05c659c451d4ddc23009
-size=8289280
-notes=Updates now install by themselves and arrive within minutes. Also new: paste a path, open in new tabs.
+version=1.6.0
+url=https://github.com/6FROSTY9/shelf/raw/f6be838863e0eba8e80343e173beb057ed281c1f/Shelf-Setup.exe
+sha256=9cae057edba420b0c911c706c539d49ae12fdfa524a2d921debbb3f5b9384039
+size=8339968
+notes=Every folder remembers its own look, Shelf picks a fitting one by itself, and there is a real Settings window.
