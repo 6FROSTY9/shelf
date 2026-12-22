@@ -1,5 +1,5 @@
-version=1.4.0
-url=https://github.com/6FROSTY9/shelf/raw/000522ff05f76aa34c5964db755f1d56007548fa/Shelf-Setup.exe
-sha256=f7a64ab656e5bcb3d4235627b3790f344a73fc5d49c78ce0645a885ce0b3acf4
-size=8110592
-notes=Make Shelf yours with ten quick questions, corner window buttons, and Properties you can edit.
+version=1.4.1
+url=https://github.com/6FROSTY9/shelf/raw/791356f65ced3400af2f305b89b63df5d2f2cb3a/Shelf-Setup.exe
+sha256=3cd2cd2ec3e0ba0ad7ee40f9cbe1593019fb7ecb7f9278630b1e2e23f3ac6f6f
+size=8129024
+notes=Updates now show up right away, and old files no longer pile up. New in 1.4: the look quiz and editable Properties.
