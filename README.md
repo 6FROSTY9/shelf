@@ -10,4 +10,4 @@ A fast, good-looking file explorer for Windows 11.
 - Its own Recycle Bin, tabs, date groups, Quick Look, light and dark
 - Can open every folder from any app, and hands it all back when you switch it off
 
-`latest.txt` tells installed copies which version is newest. `Shelf-Setup.exe` is the installer; its SHA-256 is in `latest.txt`.
+`latest.txt` tells installed copies which version is newest, `changelog.txt` says what each one brought, and `versions.txt` has every installer with its SHA-256, so you can always go back.

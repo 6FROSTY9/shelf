@@ -1,5 +1,5 @@
-version=1.6.0
-url=https://github.com/6FROSTY9/shelf/raw/f6be838863e0eba8e80343e173beb057ed281c1f/Shelf-Setup.exe
-sha256=9cae057edba420b0c911c706c539d49ae12fdfa524a2d921debbb3f5b9384039
-size=8339968
-notes=Every folder remembers its own look, Shelf picks a fitting one by itself, and there is a real Settings window.
+version=1.7.0
+url=https://github.com/6FROSTY9/shelf/raw/d8ddf8706c951fe94d19284d3bcb9819b0590e21/Shelf-Setup.exe
+sha256=fa805bcbc265f8228bab030288869d481aeb6fcb3dd88bdadf4b696c5377ea7f
+size=8389120
+notes=Fast Mode, clearer icons, instant liquid glass, a Delete button, and patch notes with a way back to any version.
