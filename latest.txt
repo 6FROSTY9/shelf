@@ -1,5 +1,5 @@
-version=1.3.0
-url=https://github.com/6FROSTY9/shelf/raw/e086869b9efc26ff76aa04bc64afd8e84cf6f580/Shelf-Setup.exe
-sha256=312169d351c437160375001c2246081fd6e600df7115b03d9e264b138e6cc0a2
-size=8010240
-notes=Win+E opens Shelf, softer shadows, and you can set how much motion blur you want.
+version=1.3.5
+url=https://github.com/6FROSTY9/shelf/raw/af210ac0969a3097d22430e0cdee4d58daa0d75f/Shelf-Setup.exe
+sha256=e90e37bece2b22fa5ccf927ca9588992522d68eb4e3f0ff46edcd05d3e2099ef
+size=8022528
+notes=Everything reacts much faster, even next to heavy apps. Lighter shadows you can adjust, and less memory.
