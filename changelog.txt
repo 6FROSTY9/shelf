@@ -1,3 +1,9 @@
+# 1.8 | 23 December 2026 | Clean Up, and a clearer selection
+- Clean Up in This PC: see what fills your drives as a ring and a list, tick what you do not need and delete it for good
+- What Windows and your account need is locked, so cleaning up cannot break your PC
+- A Refresh button on This PC, so old files and sizes no longer stick around
+- Selection: a new White style, and a blue that is really see-through instead of dark
+- Switch to any version right from Settings, Updates
 # 1.7.1 | 23 December 2026 | Light on the processor
 - Preparing the search index now uses one to two hundredths of your PC, and only hurries when you search
 - No more redrawing while nothing changes, for example after scrolling
