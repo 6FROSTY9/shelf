@@ -1,5 +1,5 @@
-version=1.5.0
-url=https://github.com/6FROSTY9/shelf/raw/f087be1ff3a199b546c6688c24182d864ebfaebc/Shelf-Setup.exe
-sha256=cecdd6b5d56029dfa5f52a638d0928d45f64f596a5349744cfff41241fb39139
-size=8258560
-notes=Photos and videos open right in Shelf, with every audio track at once. Glass now shows what is really behind it.
+version=1.5.1
+url=https://github.com/6FROSTY9/shelf/raw/2b6c0648d899b31bfd835c00a85c807c91125921/Shelf-Setup.exe
+sha256=362b9fdd6926a2bc50810763f9cb3c8d9647684bad2ff5ae912ff631bf9c3b26
+size=8281088
+notes=Paste any path to go straight there, and open folders in new tabs from everywhere.
