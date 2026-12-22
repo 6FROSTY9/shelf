@@ -1,5 +1,5 @@
-version=1.4.1
-url=https://github.com/6FROSTY9/shelf/raw/791356f65ced3400af2f305b89b63df5d2f2cb3a/Shelf-Setup.exe
-sha256=3cd2cd2ec3e0ba0ad7ee40f9cbe1593019fb7ecb7f9278630b1e2e23f3ac6f6f
+version=1.4.2
+url=https://github.com/6FROSTY9/shelf/raw/9206e55db66b72945df2822ed80f9681995c611d/Shelf-Setup.exe
+sha256=8cad80a0641e40e068533896897507480341a13bd057d0f0bdf958b4791b6fa4
 size=8129024
-notes=Updates now show up right away, and old files no longer pile up. New in 1.4: the look quiz and editable Properties.
+notes=A simpler look quiz, updates that show up right away, and no old files left behind.
