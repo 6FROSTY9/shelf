@@ -1,3 +1,8 @@
+# 1.7.1 | 23 December 2026 | Light on the processor
+- Preparing the search index now uses one to two hundredths of your PC, and only hurries when you search
+- No more redrawing while nothing changes, for example after scrolling
+- Selection Color: make the blue of selected items as faint as you like
+- Clicking a folder in the icon view no longer highlights its name
 # 1.7 | 23 December 2026 | Fast Mode, clearer icons and patch notes
 - Fast Mode: no animations, no glass, no blur. Everything is simply there, with a fraction of the memory
 - ZIP, RAR and 7Z files are now folders zipped shut, each kind in its own color
