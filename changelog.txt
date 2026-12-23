@@ -1,3 +1,6 @@
+# 2.0.1 | 23 December 2026 | Zoom out
+- Photos zoom out too, down to 10%. Use the wheel, the minus button or the minus key
+- Double-click, or click the percentage, to fit the photo to the window again
 # 2.0 | 23 December 2026 | The big one
 - Pure Liquid Glass is finished: a drop of liquid that flows, stretches and melts together, and lets the app behind Shelf shine through
 - Split view: two folders side by side, with drag and drop between them. Works together with tabs

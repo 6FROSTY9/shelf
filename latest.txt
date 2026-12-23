@@ -1,5 +1,5 @@
-version=2.0.0
-url=https://github.com/6FROSTY9/shelf/raw/de7ca56b997416700ddef7c61015411b3de3e3c4/Shelf-Setup.exe
-sha256=9afdeb6621ac8663dfedf4802c4fc790447af103f15e3127104c43b20f0539b3
-size=9120256
-notes=The big one: finished Pure Liquid Glass, split view, a search bar anywhere, Undo History, tags and more.
+version=2.0.1
+url=https://github.com/6FROSTY9/shelf/raw/703c3487138d9441d53e6c96cbb65f09f8aad93a/Shelf-Setup.exe
+sha256=dc75964272c72bf574e1efdf34852d8bf834d9e6dd61ca6071e6c138addda0c8
+size=9120768
+notes=Photos zoom out too, down to 10%.
