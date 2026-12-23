@@ -1,3 +1,18 @@
+# 2.0 | 23 December 2026 | The big one
+- Pure Liquid Glass is finished: a drop of liquid that flows, stretches and melts together, and lets the app behind Shelf shine through
+- Split view: two folders side by side, with drag and drop between them. Works together with tabs
+- A search bar over everything: Ctrl + Space, from anywhere, even with Shelf closed. It finds apps, files and folders in an instant and wears the same look as Shelf
+- Undo History: take back any move, rename, copy or deletion, not only the latest, even days later
+- Tags and color labels, and a page for each tag
+- Smart Cleanup points out old installers, archives already unpacked, forgotten downloads and empty folders
+- File in use? Shelf tells you which app has it open, and can end that app
+- This PC shows how healthy each drive is
+- Click into a name while renaming, drag Quick Access into the order you like, and give the sidebar icons your own colors
+- New experiments: Color Themes, Fluid Motion and Ambient Glow. The glow can show in Icons, in Details or everywhere, as strong as you like
+- Deleting is instant, however many files you pick, and Clean Up wipes in a moment after asking once
+- The questions at the start explain every answer and mark the one that suits most people
+- A shorter right-click menu. Space, Ctrl + E and Ctrl + D still open Quick Look, add to the Tray and duplicate
+- Updates no longer install by themselves. Shelf tells you, and you decide. Settings, Updates brings the old way back
 # 1.9 | 23 December 2026 | Space Saver
 - Extract a ZIP that doesn't fit twice: Shelf removes it piece by piece while the folder fills up. Right-click a ZIP, Extract with Space Saver
 - The whole ZIP is checked first, and Shelf tells you how much space it needs before it touches anything
