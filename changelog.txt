@@ -1,3 +1,7 @@
+# 1.8.3 | 23 December 2026 | Only one player
+- Fixed: opening a video could open the Windows player as well. Shelf no longer hands files over by itself
+- A video that is still being exported says so, and starts by itself once it is finished
+- Photos that are only in the cloud are downloaded and shown in Shelf
 # 1.8.2 | 23 December 2026 | A lighter selection
 - Selected items are now marked in a soft white at 40% instead of solid blue
 - If you picked your own color or strength, it stays. Change it any time in Settings, Appearance

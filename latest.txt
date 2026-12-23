@@ -1,5 +1,5 @@
-version=1.8.2
-url=https://github.com/6FROSTY9/shelf/raw/cee709ea1529cdcdafdfd341afed56b6051f817c/Shelf-Setup.exe
-sha256=7c6674c05896ec469aed655229b69151e83852979ec0781b492f84b08abe7f42
-size=8506368
-notes=Selected items are now marked in a soft white instead of solid blue. Your own choice in Settings stays.
+version=1.8.3
+url=https://github.com/6FROSTY9/shelf/raw/ac5e8b616264937fa2f96f9db54e010bcf2ae698/Shelf-Setup.exe
+sha256=9732a30788ae006ffea58e20c83d4c296ebe6f29d7d6cba7e70ec259ace71a53
+size=8511488
+notes=Opening a video no longer opens the Windows player as well. Videos that are still being exported start by themselves once finished.
