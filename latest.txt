@@ -1,5 +1,5 @@
-version=1.8.0
-url=https://github.com/6FROSTY9/shelf/raw/5c6d9db08a613344fc4dc7b9173225880157a9d1/Shelf-Setup.exe
-sha256=3a3847ff9ee15b9c53eef6f98eda81cd84997deb302f4d859afeaccba3cbff23
-size=8477184
-notes=Clean Up shows what fills your drives and deletes what you tick, plus a Refresh button, a White selection and a see-through blue.
+version=1.8.1
+url=https://github.com/6FROSTY9/shelf/raw/94f69d188cacdffb4cc7af7a37df96ab61c4d459/Shelf-Setup.exe
+sha256=437258732a2c48f7900d8b890bcced53be88b60ee546bb41112d5bf59a168232
+size=8505344
+notes=Photos, videos and music open in their own window, and a Windows Explorer window no longer pops up out of nowhere.

@@ -1,3 +1,7 @@
+# 1.8.1 | 23 December 2026 | Photos, videos and music in their own window
+- Photos and videos open in a separate window. Closing it no longer closes your files
+- Music plays in Shelf too, with the cover, and goes on to the next song. You can turn this off in Settings, Media
+- Fixed: a Windows Explorer window no longer pops up out of nowhere
 # 1.8 | 23 December 2026 | Clean Up, and a clearer selection
 - Clean Up in This PC: see what fills your drives as a ring and a list, tick what you do not need and delete it for good
 - What Windows and your account need is locked, so cleaning up cannot break your PC
