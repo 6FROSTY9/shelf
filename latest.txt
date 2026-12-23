@@ -1,5 +1,5 @@
-version=1.8.3
-url=https://github.com/6FROSTY9/shelf/raw/ac5e8b616264937fa2f96f9db54e010bcf2ae698/Shelf-Setup.exe
-sha256=9732a30788ae006ffea58e20c83d4c296ebe6f29d7d6cba7e70ec259ace71a53
-size=8511488
-notes=Opening a video no longer opens the Windows player as well. Videos that are still being exported start by themselves once finished.
+version=1.9.0
+url=https://github.com/6FROSTY9/shelf/raw/32fff86a782b58406ab0bbb07a96f20144eb6fa7/Shelf-Setup.exe
+sha256=f6282f77e169265422e30e0a40af9182d5b33b0e6fea7320d27e31e106ab011c
+size=8658432
+notes=Space Saver: extract a big ZIP even when it and its folder do not both fit. Right-click a ZIP to use it.

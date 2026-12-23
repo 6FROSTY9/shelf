@@ -1,3 +1,8 @@
+# 1.9 | 23 December 2026 | Space Saver
+- Extract a ZIP that doesn't fit twice: Shelf removes it piece by piece while the folder fills up. Right-click a ZIP, Extract with Space Saver
+- The whole ZIP is checked first, and Shelf tells you how much space it needs before it touches anything
+- A crash or a restart in the middle loses nothing. Open the ZIP again and it carries on
+- Off unless you choose it. The normal extract works as before and keeps the ZIP
 # 1.8.3 | 23 December 2026 | Only one player
 - Fixed: opening a video could open the Windows player as well. Shelf no longer hands files over by itself
 - A video that is still being exported says so, and starts by itself once it is finished
