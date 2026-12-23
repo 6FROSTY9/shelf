@@ -1,5 +1,5 @@
-version=1.8.1
-url=https://github.com/6FROSTY9/shelf/raw/94f69d188cacdffb4cc7af7a37df96ab61c4d459/Shelf-Setup.exe
-sha256=437258732a2c48f7900d8b890bcced53be88b60ee546bb41112d5bf59a168232
-size=8505344
-notes=Photos, videos and music open in their own window, and a Windows Explorer window no longer pops up out of nowhere.
+version=1.8.2
+url=https://github.com/6FROSTY9/shelf/raw/cee709ea1529cdcdafdfd341afed56b6051f817c/Shelf-Setup.exe
+sha256=7c6674c05896ec469aed655229b69151e83852979ec0781b492f84b08abe7f42
+size=8506368
+notes=Selected items are now marked in a soft white instead of solid blue. Your own choice in Settings stays.

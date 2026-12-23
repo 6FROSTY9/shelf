@@ -1,3 +1,6 @@
+# 1.8.2 | 23 December 2026 | A lighter selection
+- Selected items are now marked in a soft white at 40% instead of solid blue
+- If you picked your own color or strength, it stays. Change it any time in Settings, Appearance
 # 1.8.1 | 23 December 2026 | Photos, videos and music in their own window
 - Photos and videos open in a separate window. Closing it no longer closes your files
 - Music plays in Shelf too, with the cover, and goes on to the next song. You can turn this off in Settings, Media
