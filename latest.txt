@@ -1,5 +1,5 @@
-version=2.0.1
-url=https://github.com/6FROSTY9/shelf/raw/703c3487138d9441d53e6c96cbb65f09f8aad93a/Shelf-Setup.exe
-sha256=dc75964272c72bf574e1efdf34852d8bf834d9e6dd61ca6071e6c138addda0c8
-size=9120768
-notes=Photos zoom out too, down to 10%.
+version=3.0.0
+url=https://github.com/6FROSTY9/shelf/raw/7c0305763b4a3245658ff7b77d8c5b89360da8a1/Shelf-Setup.exe
+sha256=b6bf42086cd0f31e395b3bdb53082521c8a4627cb2f15ee7c3cd236481b9eefa
+size=10059776
+notes=Choose A Side Or Priority: two complete looks, five layouts, and your servers built in.

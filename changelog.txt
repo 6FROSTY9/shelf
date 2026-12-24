@@ -1,3 +1,18 @@
+# 3.0 | 24 December 2026 | Choose A Side Or Priority
+- SFTP, FTP and FTPS are built in. Switch them on in Settings, Servers: a small Servers button appears, and your server opens beside your files
+- Drag files and folders over to upload, and back to download. Many go at once, large ones in pieces, and a lost connection is picked up again
+- Open a file on the server, save it, and it goes back by itself. Rename, delete, new folders and permissions work there too
+- Passwords stay in the password store of Windows, and Shelf warns you if a server is suddenly not the one you know
+- Shelf asks a few questions again after this update: which feel you want, MacOs Glazers or Windows Glazers, which layout, and the details. Or keep your look with one click
+- A second style, Windows Glazers, built like a Windows app: tabs in the title bar, a full address bar, a row of commands, search above your places and Settings below them, details on the right, and views with a size slider in the corner. The greys of File Explorer, your own Windows accent color, and its own icons and folders. Every option you know works in it too
+- The soft glow around the pointer in Windows Glazers can be weaker, stronger or off: Settings, Appearance
+- Switching styles takes the window apart and puts it together anew. Light and dark open softly from the pointer
+- In Windows Glazers, the button beside the window buttons holds all five layouts, both styles, and light and dark
+- Five layouts, in both styles: Classic, Focus with a slim rail and the search in the middle, Dock with your places at the bottom, Reach with everything close to the mouse hand, and Command with tabs, an address bar and commands
+- Six Home pages: Overview, Launchpad, Gallery, Timeline, Dashboard, and Start with its tiles, which belongs to Windows Glazers. Pick any of them for any layout
+- All of it is in Settings, Style & Layout, where every choice is a small picture of itself
+- Copying a path works with the mouse: mark any part of it and right-click, use the Copy button, or the small copy symbol beside the path
+- Fixed: the path box showed a path you had copied before instead of the folder you are in
 # 2.0.1 | 23 December 2026 | Zoom out
 - Photos zoom out too, down to 10%. Use the wheel, the minus button or the minus key
 - Double-click, or click the percentage, to fit the photo to the window again
