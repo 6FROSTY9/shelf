@@ -1,3 +1,4 @@
+3.1.0|https://github.com/6FROSTY9/shelf/raw/d88e01fdfbf545a46b626a1d9bf8f92d87b6d630/Shelf-Setup.exe|9b7971de95916c1c628337adb75f396c7810de01b47143b969cb6831e75edf0a|10060800
 3.0.0|https://github.com/6FROSTY9/shelf/raw/7c0305763b4a3245658ff7b77d8c5b89360da8a1/Shelf-Setup.exe|b6bf42086cd0f31e395b3bdb53082521c8a4627cb2f15ee7c3cd236481b9eefa|10059776
 2.0.1|https://github.com/6FROSTY9/shelf/raw/703c3487138d9441d53e6c96cbb65f09f8aad93a/Shelf-Setup.exe|dc75964272c72bf574e1efdf34852d8bf834d9e6dd61ca6071e6c138addda0c8|9120768
 2.0.0|https://github.com/6FROSTY9/shelf/raw/de7ca56b997416700ddef7c61015411b3de3e3c4/Shelf-Setup.exe|9afdeb6621ac8663dfedf4802c4fc790447af103f15e3127104c43b20f0539b3|9120256

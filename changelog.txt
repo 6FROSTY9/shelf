@@ -1,3 +1,5 @@
+# 3.1 | 24 December 2026 | Bug Fixes
+- The back arrow works in folders opened by other apps
 # 3.0 | 24 December 2026 | Choose A Side Or Priority
 - SFTP, FTP and FTPS are built in. Switch them on in Settings, Servers: a small Servers button appears, and your server opens beside your files
 - Drag files and folders over to upload, and back to download. Many go at once, large ones in pieces, and a lost connection is picked up again

@@ -1,5 +1,5 @@
-version=3.0.0
-url=https://github.com/6FROSTY9/shelf/raw/7c0305763b4a3245658ff7b77d8c5b89360da8a1/Shelf-Setup.exe
-sha256=b6bf42086cd0f31e395b3bdb53082521c8a4627cb2f15ee7c3cd236481b9eefa
-size=10059776
-notes=Choose A Side Or Priority: two complete looks, five layouts, and your servers built in.
+version=3.1.0
+url=https://github.com/6FROSTY9/shelf/raw/d88e01fdfbf545a46b626a1d9bf8f92d87b6d630/Shelf-Setup.exe
+sha256=9b7971de95916c1c628337adb75f396c7810de01b47143b969cb6831e75edf0a
+size=10060800
+notes=Bug fixes.
