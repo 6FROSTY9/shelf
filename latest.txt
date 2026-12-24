@@ -1,5 +1,5 @@
-version=3.1.0
-url=https://github.com/6FROSTY9/shelf/raw/d88e01fdfbf545a46b626a1d9bf8f92d87b6d630/Shelf-Setup.exe
-sha256=9b7971de95916c1c628337adb75f396c7810de01b47143b969cb6831e75edf0a
-size=10060800
-notes=Bug fixes.
+version=3.2.0
+url=https://github.com/6FROSTY9/shelf/raw/c7876f1626c9018b21410aaf6212663cdbd2a4e2/Shelf-Setup.exe
+sha256=bfd1e2d345c9704a475dbd65f3de38bdc666cecc67ef1ba11d16556323855543
+size=10099200
+notes=Bug fixing and extracting options: Shelf asks before it replaces your files.

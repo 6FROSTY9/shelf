@@ -1,3 +1,6 @@
+# 3.2 | 24 December 2026 | Bug Fixing And Extracting Options
+- Extracting asks about files that are already there: Replace, Skip or Keep Both, for one or for all
+- Pasted files are selected, and undoing a copy removes it completely
 # 3.1 | 24 December 2026 | Bug Fixes
 - The back arrow works in folders opened by other apps
 # 3.0 | 24 December 2026 | Choose A Side Or Priority
